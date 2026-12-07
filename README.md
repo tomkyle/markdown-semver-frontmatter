@@ -9,10 +9,11 @@ An [agent skill](https://agentskills.io) that checks and bumps an existing seman
 ## Install
 
 ```bash
-npx skills add <your-github-username>/markdown-semver-frontmatter
+npx skills add tomkyle/markdown-semver-frontmatter@v1.0.0
 ```
 
 Works with OpenCode, Claude Code, Codex, Cursor, and [75+ other agents](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
+
 
 ## Helper script
 
